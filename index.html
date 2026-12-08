@@ -1,237 +1,137 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#08090d">
-<meta name="color-scheme" content="dark">
-<meta name="description" content="Anshu's space — a live public chat, socials and music. Read freely, pick a username only when you want to talk.">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Anshu — The Lounge">
-<meta property="og:description" content="A live public chat, socials and music. Pick a username only when you want to talk.">
-<meta name="twitter:card" content="summary">
-<title>Anshu — The Lounge</title>
-
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%239c7bff'/%3E%3Cstop offset='1' stop-color='%2375d9ed'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%2308090d'/%3E%3Ctext x='32' y='46' font-size='38' font-weight='800' text-anchor='middle' fill='url(%23g)' font-family='sans-serif'%3EA%3C/text%3E%3C/svg%3E">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-
-<noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080808">
+<title>ANSHU9S — Ghostly-inspired profile</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap');
+:root{--bg:#080808;--card:#111;--card2:#151515;--line:#202020;--white:#f7f7f7;--muted:#aaa;--glow:0 0 18px #fff8,0 0 35px #fff2}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-snap-type:y proximity}body{margin:0;background:var(--bg);color:var(--white);font-family:Outfit,Arial,sans-serif;overflow-x:hidden}
+button,a{font:inherit}a{color:inherit;text-decoration:none}.page{width:min(100%,720px);margin:auto;position:relative}
+.top-actions{position:fixed;top:18px;left:50%;transform:translateX(-50%);width:min(640px,calc(100% - 56px));display:flex;justify-content:space-between;z-index:20;pointer-events:none}
+.round{width:68px;height:68px;border-radius:25px;background:#111e;border:1px solid #1b1b1b;display:grid;place-items:center;font-size:30px;box-shadow:0 5px 20px #0008;pointer-events:auto;cursor:pointer;color:#eee}
+.round:active{transform:scale(.96)}.count{position:absolute;right:-8px;top:-8px;background:#161616;border-radius:20px;padding:4px 11px;font-size:14px;font-weight:700}
+.hero{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:110px 28px 85px;position:relative;scroll-snap-align:start}
+.avatar{width:330px;height:330px;max-width:65vw;max-height:65vw;border-radius:50%;border:9px solid #17191c;box-shadow:0 0 0 5px #0e0e0e,0 0 24px #fff1;background:radial-gradient(circle at 40% 25%,#31343c,#111 62%,#080808);display:grid;place-items:center;overflow:hidden}
+.avatar img{width:100%;height:100%;object-fit:cover}.avatar-fallback{font-size:92px;font-weight:700;letter-spacing:-8px;color:#eee;text-shadow:var(--glow)}
+.username{font-size:clamp(36px,8vw,62px);font-weight:700;letter-spacing:-1.5px;line-height:1.15;margin:25px 0 20px;text-shadow:var(--glow);display:flex;align-items:center;gap:12px}
+.verified{width:30px;height:30px;background:#079be8;color:#06111b;border-radius:50%;font-size:19px;display:grid;place-items:center;text-shadow:none;letter-spacing:0}
+.badges{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:12px;padding:10px 20px;max-width:100%;border:1px solid #333;border-radius:40px;background:#171717;box-shadow:0 0 13px #fff2;font-size:24px}
+.bio-type{font-size:clamp(22px,5vw,28px);line-height:1.35;margin:26px 0 30px;min-height:42px;text-align:center;padding:0 12px;max-width:100%;overflow-wrap:anywhere}.socials{display:flex;justify-content:center;gap:22px;align-items:center}
+.socials a{font-size:44px;font-weight:700;text-shadow:var(--glow);transition:.2s}.socials a:hover{transform:translateY(-5px)}
+.scrollhint{position:absolute;bottom:64px;text-align:center;font-size:18px}.scrollhint span{display:block;font-size:32px;line-height:1.2}
+.metrics{position:absolute;bottom:17px;left:28px;right:28px;display:flex;justify-content:space-between;align-items:center;color:#c7c7c7;font-size:17px}.metric-group{display:flex;gap:17px;align-items:center}.metric{display:flex;align-items:center;gap:8px}.metric button{background:none;border:0;color:#ccc;font-size:22px;cursor:pointer;padding:0}
+.section{min-height:100svh;padding:160px 28px 100px;position:relative;scroll-snap-align:start}.section h2{font-size:clamp(30px,6vw,40px);margin:0 0 28px;font-weight:600;letter-spacing:-1px}
+.corner-note{color:#a8a8a8;font-size:15px;margin:-12px 0 30px}
+.bio-box{border-radius:42px;background:#111;border:1px solid #1b1b1b;padding:25px 30px;font-size:25px;margin-bottom:22px}
+.widget{background:#111;border:1px solid #1e1e1e;border-radius:42px;margin:20px 0;overflow:hidden;box-shadow:0 8px 25px #0005}
+.widget-main{padding:24px 28px;display:flex;align-items:center;gap:20px;min-height:145px;position:relative}
+.widget-art{width:130px;height:130px;border-radius:24px;flex:0 0 130px;background:linear-gradient(140deg,#29202c,#0b0b0b);display:grid;place-items:center;font-size:45px;overflow:hidden}
+.widget-art img{width:100%;height:100%;object-fit:cover}
+.widget-title{font-size:28px;font-weight:500}.widget-sub{font-size:19px;color:#c6c6c6;margin-top:6px}.widget-tag{position:absolute;right:25px;top:17px;color:#999;font-size:17px}
+.pill{display:inline-block;background:#eee;color:#111;border-radius:30px;padding:8px 18px;font-size:16px;margin-top:15px}
+.recent{border-top:1px solid #292929;padding:18px 28px}.recent h3{font-size:15px;color:#ccc;margin:0 0 12px}.trackrow{display:flex;align-items:center;gap:14px;margin:10px 0}.tinyart{width:56px;height:56px;border-radius:12px;background:#252525;display:grid;place-items:center;flex:0 0 56px}.trackmeta{min-width:0;flex:1}.trackname{font-size:18px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.trackartist{font-size:16px;color:#bbb;margin-top:4px}.when{font-size:15px;color:#bbb;white-space:nowrap}
+.discord-icon{width:130px;height:130px;border-radius:50%;background:#5865f2;display:grid;place-items:center;font-size:58px;flex:0 0 130px}
+.clock{width:130px;height:130px;border-radius:50%;border:5px solid #333;display:grid;place-items:center;font-size:38px;flex:0 0 130px;background:radial-gradient(circle,#282828,#090909)}
+.audio-title{text-align:center;margin-bottom:28px}.audio-title h2{margin-bottom:12px}.audio-title p{font-size:24px;color:#ccc;margin:0}
+.player{background:linear-gradient(110deg,#202821,#111);border-radius:38px;border:1px solid #252b26;overflow:hidden}
+.player-top{padding:22px 28px;display:flex;gap:18px;align-items:center}
+.album{width:130px;height:130px;flex:0 0 130px;border-radius:22px;background:linear-gradient(135deg,#273c32,#111);display:grid;place-items:center;font-size:42px;overflow:hidden}.album img{width:100%;height:100%;object-fit:cover}
+.player-info{min-width:0;flex:1}.songtitle{font-size:25px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.songartist{font-size:20px;color:#ccc;margin-top:4px}
+.controls{display:flex;align-items:center;gap:15px;margin-top:20px}.controls button{background:none;border:0;color:#eee;font-size:25px;cursor:pointer}.controls .play{background:#eee;color:#111;width:56px;height:56px;border-radius:50%;font-size:24px}
+.time{font-size:15px;color:#ddd;white-space:nowrap}.seek{min-width:35px;flex:1;accent-color:#ddd}
+.lyrics{height:520px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:30px;gap:18px;background:radial-gradient(ellipse at center,#28332b,#121713 70%);filter:none}
+.lyric-line{font-size:clamp(22px,5vw,34px);font-weight:600;color:#ffffff;text-shadow:0 2px 14px #000;max-width:95%}.lyric-muted{color:#ffffff66;filter:blur(2px)}
+.fav-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.fav{height:300px;border-radius:38px;overflow:hidden;position:relative;background:linear-gradient(145deg,#183a60,#111);border:1px solid #242424;box-shadow:0 7px 18px #0008}
+.fav:nth-child(3n+2){background:linear-gradient(145deg,#4c1c32,#111)}.fav img{width:100%;height:100%;object-fit:cover;opacity:.7}.fav:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,#050505e8)}
+.fav-info{position:absolute;z-index:1;bottom:22px;left:20px;right:15px}.fav-title{font-size:22px;font-weight:600}.fav-artist{font-size:19px;color:#ddd;margin-top:10px}
+.carousel-controls{display:flex;justify-content:center;align-items:center;gap:15px;margin-top:28px}.carousel-controls button{width:50px;height:50px;border:0;border-radius:50%;background:#292929;color:#fff;font-size:20px;cursor:pointer}.dots{display:flex;gap:14px}.dots span{width:14px;height:14px;border-radius:50%;background:#444}.dots span.active{background:#fff}
+.guest{padding:22px;border:1px solid #222;background:#111;border-radius:30px}.guest form{display:grid;grid-template-columns:1fr;gap:12px}.guest input,.guest textarea{width:100%;padding:16px 18px;border-radius:16px;background:#090909;border:1px solid #292929;color:white;font:17px Outfit;outline:none}.guest button{background:#eee;color:#111;border:0;padding:14px 20px;border-radius:16px;font-weight:700;cursor:pointer}.comment{padding:17px 4px;border-bottom:1px solid #292929}.comment strong{font-size:17px}.comment p{color:#ccc;margin:6px 0 0;line-height:1.5}
+.bottom-metrics{position:absolute;bottom:20px;left:28px;right:28px;display:flex;justify-content:space-between;color:#c7c7c7;font-size:17px}
+#mute{font-size:29px}#chatPanel{display:none;position:fixed;z-index:30;right:20px;top:100px;width:min(360px,calc(100% - 40px));background:#141414;border:1px solid #333;border-radius:25px;padding:20px;box-shadow:0 20px 60px #000}
+#chatPanel.show{display:block}#chatPanel h3{margin:0 0 15px}#chatPanel button{margin-top:10px}
+.spark{position:absolute;color:#ddd;font-size:16px;opacity:.8;animation:twinkle 2.6s infinite alternate}.s1{top:17%;left:14%}.s2{top:25%;right:12%}.s3{top:40%;left:55%}@keyframes twinkle{from{opacity:.15;transform:scale(.7)}to{opacity:1;transform:scale(1.2)}}
+@media(max-width:520px){.top-actions{top:20px}.round{width:68px;height:68px}.hero{padding-left:25px;padding-right:25px}.avatar{width:320px;height:320px}.section{padding:160px 28px 105px}.widget-main{padding:22px 20px;gap:15px}.widget-art,.discord-icon,.clock{width:105px;height:105px;flex-basis:105px}.widget-title{font-size:24px}.widget-sub{font-size:16px}.widget-tag{font-size:14px;right:18px}.recent{padding:17px 20px}.trackname{font-size:16px}.trackartist{font-size:14px}.when{font-size:13px}.player-top{padding:20px 18px;gap:14px}.album{width:100px;height:100px;flex-basis:100px}.songtitle{font-size:21px}.songartist{font-size:17px}.controls{gap:9px}.controls .play{width:48px;height:48px}.lyrics{height:480px}.fav{height:300px;border-radius:32px}.fav-info{left:16px;bottom:18px}.fav-title{font-size:20px}.fav-artist{font-size:17px}.fav-grid{gap:15px}.bio-box{font-size:22px}.bottom-metrics{font-size:15px}}
+@media(max-width:380px){.fav{height:250px}.avatar{width:280px;height:280px}.socials{gap:16px}.socials a{font-size:38px}.metrics{font-size:14px}.widget-art,.discord-icon,.clock{width:88px;height:88px;flex-basis:88px}.widget-title{font-size:21px}}
+</style>
 </head>
-
 <body>
-
-<div class="progress" aria-hidden="true"></div>
-<div class="spot" aria-hidden="true"></div>
-<div class="noise"></div>
-<div class="blob one"></div>
-<div class="blob two"></div>
-<div class="blob three"></div>
-
-<header class="top">
-<div class="shell">
-<nav>
-<a class="logo" href="#top">ANSHU<span>®</span></a>
-<div class="navright">
-<a href="#chat">Chat</a>
-<a href="#find">Socials</a>
-<a href="#music">Music</a>
-<a class="pill" id="navJoin" href="#chat">Join chat ↗</a>
+<div class="top-actions">
+<button class="round" id="mute" aria-label="Mute or unmute">🔇</button>
+<button class="round" id="chatToggle" aria-label="Open guestbook">●<span class="count" id="commentCount">0</span></button>
 </div>
-</nav>
+<div id="chatPanel"><h3>Leave a message</h3><form id="quickForm"><input id="quickName" maxlength="24" placeholder="Your name" required><textarea id="quickText" maxlength="240" rows="3" placeholder="Write something..." required></textarea><button>Post comment</button></form></div>
+<div class="livebar"><div><span class="live-dot"></span><strong>Live watching</strong><br><small id="liveStatus">Realtime counter needs backend setup</small></div><div class="mini-controls"><button id="miniPlay" aria-label="Play or pause">▶</button><button id="miniMute" aria-label="Mute or unmute">🔇</button></div></div>\n<main class="page">
+<section class="hero" id="home">
+<span class="spark s1">✦</span><span class="spark s2">✧</span><span class="spark s3">✦</span>
+<div class="avatar" id="avatarBox"><div class="avatar-fallback">A.</div></div>
+<div class="username">anshu9s <span class="verified">✓</span></div>
+<div class="badges" aria-label="Profile badges"><span>♙</span><span>☼</span><span>🏆</span><span>♟</span><span>✦</span><span>◉</span></div>
+<div class="bio-type" id="typedBio">just vibing.</div>
+<div class="socials">
+<a href="https://discord.gg/wUFGhA7f" aria-label="Discord">☁</a>
+<a href="https://open.spotify.com/user/31t7cwn37xclqa5smvu3jt4ksp3a" aria-label="Spotify">◉</a>
+<a href="mailto:hello@example.com" aria-label="Email">✉</a>
+<a href="https://instagram.com/_anshu9s" aria-label="Instagram">♥</a>
+<a href="#" aria-label="Website">◎</a>
 </div>
-</header>
-
-<div class="shell">
-
-<main id="top">
-
-<section class="hero">
-
-<div class="hero-copy reveal">
-
-<div class="kicker">Welcome to my world</div>
-
-<h1>Hey, I'm<br><span class="shine">Anshu.</span></h1>
-
-<div class="handle">@_anshu9s</div>
-
-<p class="intro">
-Not a portfolio. Not a resume. Just my corner of the internet — come hang out in the chat, or just read along. No sign-up needed to look around.
-</p>
-
-<div class="actions">
-<a class="btn primary" href="#chat">Open the chat <span>↗</span></a>
-<a class="btn" href="#music">My soundtrack ♫</a>
-</div>
-
-</div>
-
-<div class="visual reveal">
-
-<div class="orbit"></div>
-<div class="orbit inner"></div>
-
-<div class="float-tag tag-a">✦ <b>Good energy</b> only</div>
-<div class="float-tag tag-b">♫ Always on repeat</div>
-
-<div class="profile-card">
-
-<div class="card-top">
-<span>Personal space</span>
-<span>01 / 01</span>
-</div>
-
-<div class="avatar">
-<img src="avatar.webp" width="480" height="480" alt="Anshu's profile photo" class="avatar-photo" decoding="async">
-</div>
-
-<div class="card-name">Anshu</div>
-<div class="card-user">@_anshu9s</div>
-
-<div class="card-bottom">
-<span><i class="mini-dot"></i>In my own lane</span>
-<span>Since '06</span>
-</div>
-
-</div>
-</div>
-
+<div class="scrollhint">Scroll for more<span>↓</span></div>
+<div class="metrics"><div class="metric">● <span id="views">6,842</span></div><div class="metric-group"><div class="metric"><button id="likeBtn">♧</button><span id="likes">292</span></div><div class="metric"><button id="dislikeBtn">♧</button><span id="dislikes">3</span></div></div></div>
 </section>
-
-<div class="marquee" aria-hidden="true">
-<div class="track">
-<span>Good energy only</span><i>✦</i><span>Always on repeat</span><i>✦</i><span>In my own lane</span><i>✦</i><span>Stay a little</span><i>✦</i><span>Explore a little</span><i>✦</i><span>Just being me</span><i>✦</i>
-<span>Good energy only</span><i>✦</i><span>Always on repeat</span><i>✦</i><span>In my own lane</span><i>✦</i><span>Stay a little</span><i>✦</i><span>Explore a little</span><i>✦</i><span>Just being me</span><i>✦</i>
+<section class="section" id="about">
+<span class="spark s1">✧</span><h2>About me</h2><div class="corner-note">Live Widgets (Stats.fm, Discord & Timezone) ✧</div>
+<div class="bio-box">Hi. I am Anshu.</div>
+<div class="widget">
+<div class="widget-main"><div class="widget-art">♫</div><div><div class="widget-title">_anshu9s</div><div class="widget-sub">Music lover · listening lately</div><a class="pill" href="https://open.spotify.com/user/31t7cwn37xclqa5smvu3jt4ksp3a">View profile ↗</a></div><div class="widget-tag">▮ Stats.fm</div></div>
+<div class="recent"><h3>RECENT TRACKS</h3><div class="trackrow"><div class="tinyart">♫</div><div class="trackmeta"><div class="trackname">Your recent track will appear here</div><div class="trackartist">Connect music service later</div></div><div class="when">—</div></div><div class="trackrow"><div class="tinyart">♪</div><div class="trackmeta"><div class="trackname">Favourite music</div><div class="trackartist">Your favourite artist</div></div><div class="when">—</div></div></div>
 </div>
-</div>
-
-<section class="lounge reveal" id="chat">
-
-<div class="heading">
-<span>The Lounge · live chat</span>
-</div>
-
-<div class="lounge-grid">
-
-<div class="chat-card">
-
-<div class="chat-head">
-<div class="ch-title">
-<b>The Lounge</b>
-<small>Anyone can read. Pick a username to talk.</small>
-</div>
-<div class="live" id="chatLive" data-state="connecting"><i></i><span id="chatLiveText">Connecting…</span></div>
-</div>
-
-<div class="chat-body">
-<div class="chat-log" id="chatLog" role="log" aria-live="polite" aria-label="Chat messages" tabindex="0"></div>
-<button class="jump" id="chatJump" type="button" hidden>New messages ↓</button>
-</div>
-
-<form class="composer" id="composer" autocomplete="off" hidden>
-<span class="who" id="composerWho"></span>
-<textarea id="msgInput" rows="1" maxlength="500" placeholder="Say something nice…" aria-label="Message"></textarea>
-<button class="send" id="sendBtn" type="submit" aria-label="Send message">
-<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
-</button>
-<div class="c-meta"><span id="msgCount"></span><span id="sendErr" role="alert"></span></div>
-</form>
-
-<form class="join" id="joinForm" autocomplete="off">
-<div class="join-copy">
-<b>Want to talk?</b>
-<span>Pick a username. One per person, saved on this browser and it can't be changed later.</span>
-</div>
-<div class="join-row">
-<span class="at">@</span>
-<input id="nameInput" type="text" maxlength="20" placeholder="your_username" spellcheck="false" autocapitalize="none" autocomplete="off" aria-label="Username">
-<button class="btn primary" id="joinBtn" type="submit">Join chat</button>
-</div>
-<div class="hint" id="nameHint" role="status"></div>
-</form>
-
-</div>
-
-<aside class="side">
-
-<div class="side-card" id="handleCard">
-<div class="side-title">Your handle</div>
-<div id="handleBody"></div>
-</div>
-
-<div class="side-card" id="find">
-<div class="side-title">Find me around the internet</div>
-
-<a class="link-row" href="https://www.instagram.com/_anshu9s/" target="_blank" rel="noopener">
-<div class="s-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6"/></svg></div>
-<div><div class="s-name">Instagram</div><div class="s-sub">Little moments, daily life</div></div>
-<span class="arrow">↗</span>
-</a>
-
-<a class="link-row" href="https://open.spotify.com/user/31t7cwn37xclqa5smvu3jt4ksp3a" target="_blank" rel="noopener">
-<div class="s-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M7 9.6c3.4-1 7-.7 10 1"/><path d="M7.6 12.7c2.8-.8 5.6-.5 8 .9"/><path d="M8.2 15.6c2.2-.6 4.3-.4 6.1.6"/></svg></div>
-<div><div class="s-name">Spotify</div><div class="s-sub">My music universe</div></div>
-<span class="arrow">↗</span>
-</a>
-
-<a class="link-row" href="https://discord.gg/kSSDvrbv" target="_blank" rel="noopener">
-<div class="s-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 6.5c3-1.4 6-1.4 9 0 1.9 2.8 2.9 5.7 3 8.7-1.4 1.2-2.9 1.9-4.4 2.2l-1-1.7c-1.4.4-2.8.4-4.2 0l-1 1.7c-1.5-.3-3-1-4.4-2.2.1-3 1.1-5.9 3-8.7z"/><circle cx="9.3" cy="12.2" r="1.1"/><circle cx="14.7" cy="12.2" r="1.1"/></svg></div>
-<div><div class="s-name">Discord</div><div class="s-sub">Let's hang out</div></div>
-<span class="arrow">↗</span>
-</a>
-
-<!-- Telegram: add your username link here, then remove these comment markers.
-<a class="link-row" href="https://t.me/YOUR_USERNAME" target="_blank" rel="noopener">
-<div class="s-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 4 3 11l6 2 2 6 3-4 5 3z"/><path d="M9 13 21 4"/></svg></div>
-<div><div class="s-name">Telegram</div><div class="s-sub">A quick hello</div></div>
-<span class="arrow">↗</span>
-</a>
--->
-</div>
-
-<div class="side-card music" id="music">
-<div class="music-top">
-<div class="music-art">♫</div>
-<div>
-<div class="music-label">A soft little soundtrack</div>
-<div class="music-title">A calm moment with Anshu</div>
-<div class="music-sub">Original instrumental • No vocals</div>
-</div>
-</div>
-<div class="music-row">
-<div class="bars" aria-hidden="true">
-<i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
-</div>
-<button class="music-btn" id="musicToggle" type="button">▶ Play Music</button>
-</div>
-<div class="music-note" id="musicStatus">Tap Play Music to start.</div>
-</div>
-
-</aside>
-
-</div>
+<div class="widget"><div class="widget-main"><div class="discord-icon">☁</div><div><div class="widget-title">_anshu9s</div><div class="widget-sub">Discord community</div><a class="pill" href="https://discord.gg/wUFGhA7f">Join Discord ↗</a></div><div class="widget-tag">☁ Discord</div></div></div>
+<div class="widget"><div class="widget-main"><div class="clock">◷</div><div><div class="widget-title" id="clockTime">--:--:-- <small>(IST)</small></div><div class="widget-sub" id="clockDate">India Standard Time</div><span class="pill">Your local time</span></div><div class="widget-tag">◷ Timezone</div></div></div>
+<div class="bottom-metrics"><div>● 6,842</div><div>♧ 292　♧ 3</div></div>
 </section>
-
-<section class="endnote reveal">
-<p>Stay a little.<br><span>Say hi.</span></p>
-<small>You're always welcome here</small>
+<section class="section" id="audio">
+<div class="audio-title"><h2>Page Audio & Lyrics</h2><p>Now Playing...</p></div>
+<div class="player"><div class="player-top"><div class="album">♫</div><div class="player-info"><div class="songtitle" id="audioName">Your background music</div><div class="songartist" id="audioArtist">Royalty-free audio · add your track</div><div class="controls"><button id="prev" aria-label="Previous">|◀</button><button class="play" id="play" aria-label="Play">▶</button><button id="next" aria-label="Next">▶|</button><span class="time" id="elapsed">0:00</span><input class="seek" id="seek" type="range" min="0" max="100" value="0"><span class="time" id="duration">—:—</span></div></div></div>
+<div class="lyrics"><div class="lyric-line lyric-muted">A little quiet in the midnight air</div><div class="lyric-line" id="lyricCurrent">Alfaaz — ready to play</div><div class="lyric-line lyric-muted">Take your time, stay a while</div><div class="pill">♫ Alfaaz · Hamza Malik, Zain Zohaib</div></div></div>
+<audio id="audioEl" src="Alfaaz.mp3" preload="auto" loop></audio>
+<div class="bottom-metrics"><div>● 6,842</div><div>♧ 292　♧ 3</div></div>
 </section>
-
+<section class="section" id="favourites">
+<h2>Favourite Tracks & Artists</h2>
+<div class="fav-grid" id="favGrid">
+<div class="fav"><div class="fav-info"><div class="fav-title">Favourite song 01</div><div class="fav-artist">Artist name</div></div></div>
+<div class="fav"><div class="fav-info"><div class="fav-title">Favourite song 02</div><div class="fav-artist">Artist name</div></div></div>
+<div class="fav"><div class="fav-info"><div class="fav-title">Favourite song 03</div><div class="fav-artist">Artist name</div></div></div>
+<div class="fav"><div class="fav-info"><div class="fav-title">Favourite song 04</div><div class="fav-artist">Artist name</div></div></div>
+</div>
+<div class="carousel-controls"><button id="backFav">◀</button><div class="dots"><span class="active"></span><span></span><span></span><span></span><span></span><span></span></div><button id="nextFav">▶</button></div>
+<div class="bottom-metrics"><div>● 6,842</div><div>♧ 292　♧ 3</div></div>
+</section>
+<section class="section" id="guestbook">
+<h2>Guestbook</h2><div class="corner-note">Leave a little message ✧</div>
+<div class="guest"><form id="commentForm"><input id="name" maxlength="24" placeholder="Your name" required><textarea id="message" rows="3" maxlength="240" placeholder="Write a comment..." required></textarea><button type="submit">Post comment</button></form><div id="comments"></div><p style="font-size:12px;color:#888;margin:18px 0 0">Demo mode: comments are stored in this browser only. A shared guestbook needs a database/backend.</p></div>
+</section>
 </main>
-
-<footer>
-<span>© <span id="year">2026</span> <b>Anshu</b></span>
-<span>Just being me ✦</span>
-</footer>
-
-</div>
-
-<script src="app.js" defer></script>
-<script type="module" src="chat.js"></script>
-
-</body>
-</html>
+<script>
+const audio=document.getElementById('audioEl'),play=document.getElementById('play'),mute=document.getElementById('mute'),seek=document.getElementById('seek');
+let muted=true;
+audio.muted=true;
+mute.onclick=()=>{muted=!muted;audio.muted=muted;mute.textContent=muted?'🔇':'🔊';};
+play.onclick=()=>{if(audio.paused){audio.play().then(()=>play.textContent='Ⅱ').catch(()=>{play.textContent='▶';});}else{audio.pause();play.textContent='▶';}};
+audio.onloadedmetadata=()=>{document.getElementById('duration').textContent=fmt(audio.duration);};
+audio.ontimeupdate=()=>{if(audio.duration){seek.value=audio.currentTime/audio.duration*100;document.getElementById('elapsed').textContent=fmt(audio.currentTime);document.getElementById('duration').textContent=fmt(audio.duration);}};
+seek.oninput=()=>{if(audio.duration)audio.currentTime=seek.value/100*audio.duration;};
+audio.onplay=()=>{play.textContent='Ⅱ';document.getElementById('miniPlay').textContent='Ⅱ';};audio.onpause=()=>{play.textContent='▶';document.getElementById('miniPlay').textContent='▶';};document.getElementById('miniPlay').onclick=()=>play.click();document.getElementById('miniMute').onclick=()=>mute.click();
+function fmt(s){return Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');}
+function updateClock(){const d=new Date();document.getElementById('clockTime').innerHTML=d.toLocaleTimeString('en-IN',{hour12:false})+' <small>(UTC+5:30)</small>';document.getElementById('clockDate').textContent=d.toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric'})+' · Your time';}updateClock();setInterval(updateClock,1000);
+const comments=document.getElementById('comments'),count=document.getElementById('commentCount');
+function addComment(n,t){const box=document.createElement('div');box.className='comment';const strong=document.createElement('strong');strong.textContent=n;const p=document.createElement('p');p.textContent=t;box.append(strong,p);comments.prepend(box);count.textContent=String(Number(count.textContent)+1);}
+document.getElementById('commentForm').onsubmit=e=>{e.preventDefault();addComment(document.getElementById('name').value.trim(),document.getElementById('message').value.trim());e.target.reset();};
+document.getElementById('quickForm').onsubmit=e=>{e.preventDefault();addComment(document.getElementById('quickName').value.trim(),document.getElementById('quickText').value.trim());e.target.reset();document.getElementById('chatPanel').classList.remove('show');};
+document.getElementById('chatToggle').onclick=()=>document.getElementById('chatPanel').classList.toggle('show');
+let likes=292,dislikes=3;document.getElementById('likeBtn').onclick=()=>document.getElementById('likes').textContent=++likes;document.getElementById('dislikeBtn').onclick=()=>document.getElementById('dislikes').textContent=++dislikes;
+document.getElementById('nextFav').onclick=()=>document.getElementById('favGrid').append(document.getElementById('favGrid').firstElementChild);document.getElementById('backFav').onclick=()=>document.getElementById('favGrid').prepend(document.getElementById('favGrid').lastElementChild);
+</script>
+</body></html>
